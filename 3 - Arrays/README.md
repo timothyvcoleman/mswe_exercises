@@ -1,7 +1,7 @@
 # Exercise 3: Arrays
 ## Strategy: Minimize Iteration, Utilize Array Operations
 
-This Go program reads a text file, converts select letters to their single-character leet equivalents, and returns the five bigrams that occur most frequently, along with their count. 
+This Python program reads a text file, converts select letters to their single-character leet equivalents, and returns the five bigrams that occur most frequently, along with their count. 
 
 **Usage:** `python3 main.py <file_path>`
 
